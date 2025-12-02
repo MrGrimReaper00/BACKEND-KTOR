@@ -20,7 +20,7 @@ object DatabaseConfig {
         config.driverClassName = "org.postgresql.Driver"
         config.jdbcUrl = "jdbc:postgresql://localhost:5432/musica_db"
         config.username = "postgres"
-        config.password = "password"
+        config.password = "anona29050XD"
         config.maximumPoolSize = 10
         config.isAutoCommit = false
         config.transactionIsolation = "TRANSACTION_REPEATABLE_READ"
